@@ -1,0 +1,11 @@
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Dependencias y artefactos
+node_modules/
+vendor/
+*.log
+*.zip

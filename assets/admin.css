@@ -1,0 +1,65 @@
+.pspdf-wrap .pspdf-filters {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 16px;
+	margin: 16px 0;
+	max-width: 760px;
+}
+
+.pspdf-filter-row {
+	display: flex;
+	gap: 20px;
+	margin-bottom: 12px;
+}
+
+.pspdf-filter-row label {
+	font-weight: 600;
+}
+
+.pspdf-filter-row input[type="date"] {
+	margin-top: 4px;
+}
+
+.pspdf-statuses {
+	border: 1px solid #e0e0e0;
+	border-radius: 4px;
+	padding: 10px 12px;
+	margin-bottom: 12px;
+}
+
+.pspdf-statuses legend {
+	font-weight: 600;
+	padding: 0 4px;
+}
+
+.pspdf-status {
+	display: inline-block;
+	margin: 4px 16px 4px 0;
+	white-space: nowrap;
+}
+
+.pspdf-wrap table.wp-list-table {
+	max-width: 1000px;
+	margin-bottom: 8px;
+}
+
+.pspdf-wrap .check-column {
+	width: 2.2em;
+	text-align: center;
+	vertical-align: middle;
+}
+
+.pspdf-logo-preview img {
+	display: block;
+	max-width: 220px;
+	max-height: 90px;
+	margin-bottom: 8px;
+	border: 1px solid #dcdcde;
+	padding: 4px;
+	background: #fff;
+}
+
+.pspdf-stock-actions .button {
+	margin-right: 6px;
+}
